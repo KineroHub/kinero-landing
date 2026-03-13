@@ -1,0 +1,114 @@
+═══════════════════════════════════════════════════════════════
+   🎬 KINERO - ISTRUZIONI PER METTERE ONLINE IL SITO 🚀
+═══════════════════════════════════════════════════════════════
+
+📁 HAI SCARICATO TUTTI I FILE? PERFETTO!
+
+Ora segui questi 5 passi SEMPLICISSIMI:
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1️⃣  VAI SU GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Apri il browser e vai su:
+👉 https://github.com/signup
+
+Se hai già un account, fai login su:
+👉 https://github.com/login
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2️⃣  CREA UN NUOVO REPOSITORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Vai su:
+👉 https://github.com/new
+
+Compila così:
+📝 Repository name: kinero.io
+📝 Public: ✅ (selezionato)
+📝 NON spuntare nulla (né README, né .gitignore, né license)
+
+Clicca il pulsante verde "Create repository"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3️⃣  CARICA I FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nella pagina che si apre, clicca sul link:
+👉 "uploading an existing file"
+
+Poi:
+1. Apri la cartella dove hai questi file
+2. Seleziona TUTTO (Ctrl+A su Windows, Cmd+A su Mac)
+3. TRASCINA tutto dentro l'area grigia su GitHub
+4. Aspetta che carichi
+5. Scrivi "Initial commit" in basso
+6. Clicca "Commit changes"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4️⃣  ATTIVA GITHUB PAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nel tuo repository appena creato:
+
+1. Clicca "Settings" (in alto)
+2. Clicca "Pages" (menu a sinistra)
+3. Sotto "Build and deployment":
+   Source: seleziona "GitHub Actions"
+4. FATTO!
+
+Aspetta 2-3 minuti, poi clicca "Actions" (in alto)
+Quando vedi il segno verde ✅ il sito è ONLINE!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5️⃣  COLLEGA IL DOMINIO KINERO.IO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Torna su: Settings → Pages
+
+Sotto "Custom domain" scrivi:
+👉 kinero.io
+
+Clicca "Save"
+
+Poi vai sul sito dove hai comprato kinero.io e configura i DNS:
+
+╔═══════════════════════════════════════════════════════════╗
+║  AGGIUNGI QUESTI 4 RECORD A (tutti con nome "@"):        ║
+║                                                            ║
+║  185.199.108.153                                          ║
+║  185.199.109.153                                          ║
+║  185.199.110.153                                          ║
+║  185.199.111.153                                          ║
+║                                                            ║
+║  AGGIUNGI QUESTO RECORD CNAME:                            ║
+║  Nome: www                                                ║
+║  Valore: TUO-USERNAME.github.io                           ║
+║  (sostituisci TUO-USERNAME con il tuo vero username!)     ║
+╚═══════════════════════════════════════════════════════════╝
+
+Aspetta 20-60 minuti.
+
+Poi vai su https://kinero.io
+
+🎉 IL TUO SITO È LIVE! 🎉
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📚 ALTRE INFORMAZIONI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 Leggi ISTRUZIONI-DEPLOY.md per la guida completa e dettagliata
+📄 Leggi README.md per informazioni tecniche sul progetto
+
+Problemi? Scrivi a: hello@kinero.io
+
+
+═══════════════════════════════════════════════════════════════
+           FATTO CON ❤️ PER KINERO ECOSYSTEM
+═══════════════════════════════════════════════════════════════
